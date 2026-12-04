@@ -1,0 +1,43 @@
+# Blood Donation Management System
+
+## Project Description
+The Blood Donation Management System is a web-based application developed to connect blood donors with people who need blood. It helps users register as blood donors, search for available donors, and submit blood requests easily.
+
+## Technologies Used
+- **Frontend:** HTML, CSS, JavaScript
+- **Backend:** Java, Spring Boot
+- **Database:** MySQL
+- **Tools:** Visual Studio Code, MySQL Workbench
+
+## Features
+- Donor Registration
+- Search for Blood Donors
+- Blood Request Management
+- User Login
+- Admin Management
+- Store donor details in MySQL database
+
+## Modules
+1. Home Page
+2. Donor Registration
+3. Find Blood Donors
+4. Blood Request
+5. Login
+6. Admin Dashboard
+
+## How to Run the Project
+1. Clone or download this repository.
+2. Open the project in Visual Studio Code.
+3. Configure MySQL database settings in `application.properties`.
+4. Create the `blood_donation` database in MySQL.
+5. Run the Spring Boot application.
+6. Open your browser and visit `http://localhost:8080`.
+
+## Project Objective
+The main objective is to make blood donation easier by connecting donors and recipients through a simple and user-friendly web application.
+
+## Author
+Thonda Mounika
+
+---
+**Helping save lives through technology!**
